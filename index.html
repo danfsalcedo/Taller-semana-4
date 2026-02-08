@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario HTML - Actividad</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Actividad Formularios HTML</h1>
+
+    <!-- Fragmento 1 -->
+    <section class="card">
+      <h2>Fragmento 1: Formulario completo</h2>
+      <form>
+        <p>Nombre: <input type="text" name="nombre" size="40"></p>
+        <p>Año de nacimiento:
+          <input type="number" name="nacido" min="1900">
+        </p>
+        <p>
+          <input type="radio" name="hm2" value="h"> Hombre
+          <input type="radio" name="hm2" value="m"> Mujer
+        </p>
+        <div class="buttons">
+          <input type="submit" value="Enviar">
+          <input type="reset" value="Borrar">
+        </div>
+      </form>
+    </section>
+    
+    <!-- Fragmento 2 -->
+    <section class="card">
+      <h2>Fragmento 2: Nombre y sexo</h2>
+      <p>Nombre: <input type="text" name="nombre" required></p>
+      <p>
+        <input type="radio" name="hm" value="h"> Hombre
+        <input type="radio" name="hm" value="m"> Mujer
+      </p>
+    </section>
+
+
+    <!-- Fragmento 3 -->
+    <section class="card">
+      <h2>Fragmento 3: Apellidos</h2>
+      <input type="text" name="apellidos" placeholder="Escriba sus dos apellidos">
+    </section>
+
+    <!-- Fragmento 4 -->
+    <section class="card">
+      <h2>Fragmento 4: Datos personales</h2>
+      <input type="text" placeholder="Nombre">
+      <input type="text" placeholder="Apellidos">
+      <input type="text" placeholder="Nacionalidad">
+    </section>
+
+    <!-- Fragmento 5 -->
+    <section class="card">
+      <h2>Fragmento 5: Usuario y contraseña</h2>
+      <input type="text" placeholder="Usuario" maxlength="6">
+      <input type="password" placeholder="Contraseña" minlength="6">
+    </section>
+
+    <!-- Fragmento 6 -->
+    <section class="card">
+      <h2>Fragmento 6: Botón submit</h2>
+      <input type="submit" value="Enviar">
+    </section>
+
+    <!-- Fragmento 7 -->
+    <section class="card">
+      <h2>Fragmento 7: Botón con imagen</h2>
+      <button class="icon-button">
+        <img src="imgHTML.jpg" alt="Enviar">
+        Enviar
+      </button>
+    </section>
+
+    <!-- Fragmento 8 -->
+    <section class="card">
+      <h2>Fragmento 8: Contraseña simple</h2>
+      <p>Ingresa tu contraseña:</p>
+      <input type="password" placeholder="Contraseña">
+    </section>
+
+    <!-- Fragmento 9 -->
+    <section class="card">
+      <h2>Fragmento 9: Número</h2>
+      <input type="number" placeholder="Escriba un número">
+    </section>
+
+    <!-- Fragmento 10 -->
+    <section class="card">
+      <h2>Fragmento 10: Fecha</h2>
+      <input type="date" name="fecha">
+    </section>
+
+    <!-- Fragmento 11 -->
+    <section class="card">
+      <h2>Fragmento 11: Área de texto</h2>
+      <textarea rows="4" placeholder="Escriba algo"></textarea>
+    </section>
+
+    <!-- Fragmento 12 -->
+    <section class="card">
+      <h2>Fragmento 12: Menú desplegable</h2>
+      <select>
+        <option>Uno</option>
+        <option>Dos</option>
+        <option selected>Tres</option>
+      </select>
+    </section>
+
+  </div>
+
+</body>
+</html>
